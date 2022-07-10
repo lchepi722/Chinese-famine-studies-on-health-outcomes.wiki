@@ -3,38 +3,71 @@
 Below is a list of Chinese famine studies on health outcomes published in 2021 and before. The search was conducted in English databases (PubMed, Embase, and Web of Science) and Chinese databases (Chinese Wanfang Data, Chinese National Knowledge Infrastructure) on December 10th, 2021. The search strategy was similar to that was described in the methods section. These studies were listed by year of publication.
 
 2021 (Total: 32)
+
 Tao, Boni, et al. "Fetal exposure to the Great Chinese Famine and risk of ischemic stroke in midlife." European Journal of Neurology 28.4 (2021): 1244-1252.
+
 VanEvery, Hannah, et al. "In utero and early life exposure to the Great Chinese Famine and risk of rheumatoid arthritis in adulthood." Arthritis & Rheumatology 73.4 (2021): 596-603.
+
 Liu, Lin, et al. "Early-life exposure to the Chinese famine and risk of carotid intima-media thickness increased in adulthood." Nutrition, Metabolism and Cardiovascular Diseases 31.3 (2021): 841-848.
+
 Wang, Bin, et al. "Early-life exposure to the Chinese famine, genetic susceptibility and the risk of type 2 diabetes in adulthood." Diabetologia (2021): 1-9.
+
 Zhang, Lin, et al. "Individual and combined association analysis of famine exposure and serum uric acid with hypertension in the mid-aged and older adult: a population-based cross-sectional study." BMC Cardiovascular Disorders 21.1 (2021): 1-14.
+
 Guo, Jiahui, et al. "Exposure to the Chinese Great Famine in early life and thyroid function and disorders in adulthood: a cross-sectional study." Thyroid 31.4 (2021): 563-571.
+
 Rong, Hongguo, et al. "Exposure to Chinese famine in early life and the risk of sensory impairment in adulthood." J Epidemiol Community Health 75.1 (2021): 16-21.
+
 Li, Shuxia, et al. "Differential Regulation of the DNA Methylome in Adults Born During the Great Chinese Famine in 1959-1961." Available at SSRN 3763755.
+
 Li, Jinhu, and Nidhiya Menon. "Echo Effects of Health Shocks: The Intergenerational Consequences of Prenatal and Early-Life Malnutrition during the Great Leap Forward Famine in China." The Journal of Development Studies (2021): 1-28.
+
 Li, Yaru, and Zhongxin Hong. "Exposure to the Chinese famine in early life and self-reported arthritis risk in adulthood." Psychology, Health & Medicine (2021): 1-10.
+
 Li, Yanan, and Naveen Sunder. "What Doesn’t Kill Her, Will Make Her Depressed." Economics & Human Biology (2021): 101064.
+
 Li, Wei, et al. "Exposure to famine in early life and self-rated health status among Chinese adults: a cross-sectional study from the Chinese Health and Retirement Longitudinal Study (CHARLS)." BMJ open 11.10 (2021): e048214.
+
 Li, Jie, et al. "Famine and Trajectories of Body Mass Index, Waist Circumference, and Blood Pressure in Two Generations: Results From the CHNS From 1993–2015." Hypertension (2021): HYPERTENSIONAHA-121.
+
 Wang, Zhenghe, et al. "Early-Life Exposure to the Chinese Great Famine and Later Cardiovascular Diseases." International Journal of Public Health 66 (2021): 7.
+
 Wang, Chenggang, and Huixia Wang. "The long-term effects of the Chinese great famine on mental health." Applied Economics Letters (2021): 1-7.
+
 Zhang, Lin, et al. "Individual and Combined Effect of Famine Exposure and Obesity Parameters on Dyslipidemia in Mid-Aged and Older Adult: A Population-Based Cross-Sectional Study." (2021).
+
 Jiang, Huiru, et al. "Exposure to the Great Famine in Early Life and the Risk of Obesity in Adulthood: A Report Based on the China Health and Nutrition Survey." Nutrients 13.4 (2021): 1285.
+
 Hu, Xiang, et al. "Associations of early-life exposure to famine with abdominal fat accumulation are independent of family history of diabetes and physical activity." British Journal of Nutrition 125.8 (2021): 943-950.
+
 Han, Xu, et al. "Cardiometabolic Traits Mediated the Relationship from Early Life Famine Exposure to Adulthood Nonalcoholic Fatty Liver Disease Risk." British Journal of Nutrition (2021): 1-27.
+
 Huang, Yu-Qing, et al. "The relationship between famine exposure during early life and ascending aorta dilatation in adults." British Journal of Nutrition (2021): 1-8.
+
 Huang, Yu-qing, et al. "The relationship between famine exposure during early life and carotid plaque in adulthood." European Journal of Clinical Nutrition 75.3 (2021): 546-554.
+
 Huang, Y‐Q., et al. "The relationship between famine exposure in early life and left atrial enlargement in adulthood." Journal of Human Nutrition and Dietetics 34.2 (2021): 356-364.
+
 Meng, Ruogu, et al. "222 Long-term mortality after early famine exposure: findings from the China Kadoorie Biobank." International Journal of Epidemiology 50.Supplement_1 (2021): dyab168-434.
+
 Wang, Yuying, et al. "Metabolites in the association between early-life famine exposure and type 2 diabetes in adulthood over a 5-year follow-up period." BMJ Open Diabetes Research and Care 9.1 (2021): e001935.
+
 Deng, Zichen, and Maarten Lindeboom. Early-life Famine Exposure, Hunger Recall and Later-life Health. No. 21-054/V. Tinbergen Institute, 2021.
+
 Qin, Qiaojing, et al. "Undernutrition when young and the risk of poor renal function in adulthood in women with diabetes in Shanghai, China." Journal of International Medical Research 49.5 (2021): 03000605211016671.
+
 Guo, H. J., et al. "Association analysis of famine exposure during early life and risk of hypertension in adulthood." Zhonghua yu Fang yi xue za zhi [Chinese Journal of Preventive Medicine] 55.6 (2021): 732-736.
+
 Liu, Chunyu, et al. "Early-life famine exposure and rheumatoid arthritis in Chinese adult populations: a retrospective cohort study." BMJ open 11.7 (2021): e043416.
+
 Zhang, Xinyuan, et al. "In utero and childhood exposure to the Great Chinese Famine and risk of cancer in adulthood: the Kailuan Study." The American Journal of Clinical Nutrition (2021).
+
 Wang, Bin, et al. "Early-life exposure to the Chinese famine, genetic susceptibility and the risk of type 2 diabetes in adulthood." Diabetologia (2021): 1-9.
+
 Wang, Yu, et al. "Exposure to Chinese Famine in the Early Life, Adulthood Obesity Patterns, and the Incidence of Hypertension: A 22-Year Cohort Study." Annals of Nutrition and Metabolism (2021): 1-7.
+
 Cheng, Mingwang, Zhouxiang Wang, and Ning Neil Yu. "Long-Term Mental Health Costs of the Great Chinese Famine." Available at SSRN 3922174 (2021).
+
 
 2020 (Total: 32)
 Cheng, Qu, et al. "Prenatal and early-life exposure to the Great Chinese Famine increased the risk of tuberculosis in adulthood across two generations." Proceedings of the National Academy of Sciences 117.44 (2020): 27549-27555.
