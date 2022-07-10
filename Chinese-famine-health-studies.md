@@ -1,4 +1,5 @@
 **Supplementary Reference List for Figure 1. Chinese famine studies on disease outcomes**
+
 Below is a list of Chinese famine studies on health outcomes published in 2021 and before. The search was conducted in English databases (PubMed, Embase, and Web of Science) and Chinese databases (Chinese Wanfang Data, Chinese National Knowledge Infrastructure) on December 10th, 2021. The search strategy was similar to that was described in the methods section. These studies were listed by year of publication.
 
 2021 (Total: 32)
